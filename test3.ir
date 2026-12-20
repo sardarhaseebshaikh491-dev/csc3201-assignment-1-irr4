@@ -1,0 +1,11 @@
+READ moisture
+READ temperature
+IF moisture < 25 THEN
+    PUMP_ON
+ELSE
+    IF temperature > 40 THEN
+        PUMP_ON
+    ELSE
+        PUMP_OFF
+    END
+END

@@ -1,0 +1,6 @@
+READ temperature
+IF temperature > 35 THEN
+    PUMP_ON
+ELSE
+    PUMP_OFF
+END

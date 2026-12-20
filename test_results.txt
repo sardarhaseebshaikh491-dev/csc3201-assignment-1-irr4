@@ -1,0 +1,43 @@
+CSC 3201 - IRRIGATION COMPILER TEST RESULTS
+Target: IRR-4 | Registers: ['R0', 'R1', 'R2', 'R3']
+=======================================================
+
+TEST FILE: test1.ir
+Sensors: {'moisture': [20]}
+Target instructions: 13
+Optimized instructions: 13
+Before: {'actions': ['PUMP_ON'], 'instructions': 7, 'cost': 14, 'sensor_reads': 1}
+After:  {'actions': ['PUMP_ON'], 'instructions': 7, 'cost': 14, 'sensor_reads': 1}
+Pump logs match: True
+
+TEST FILE: test2.ir
+Sensors: {'temperature': [40]}
+Target instructions: 13
+Optimized instructions: 13
+Before: {'actions': ['PUMP_ON'], 'instructions': 7, 'cost': 14, 'sensor_reads': 1}
+After:  {'actions': ['PUMP_ON'], 'instructions': 7, 'cost': 14, 'sensor_reads': 1}
+Pump logs match: True
+
+TEST FILE: test3.ir
+Sensors: {'moisture': [30], 'temperature': [45]}
+Target instructions: 24
+Optimized instructions: 24
+Before: {'actions': ['PUMP_ON'], 'instructions': 13, 'cost': 24, 'sensor_reads': 2}
+After:  {'actions': ['PUMP_ON'], 'instructions': 13, 'cost': 24, 'sensor_reads': 2}
+Pump logs match: True
+
+TEST FILE: test4.ir
+Sensors: {'moisture': [50], 'temperature': [25]}
+Target instructions: 24
+Optimized instructions: 24
+Before: {'actions': ['PUMP_ON'], 'instructions': 14, 'cost': 24, 'sensor_reads': 2}
+After:  {'actions': ['PUMP_ON'], 'instructions': 14, 'cost': 24, 'sensor_reads': 2}
+Pump logs match: True
+
+TEST FILE: test5.ir
+Sensors: {'moisture': [60]}
+Target instructions: 13
+Optimized instructions: 13
+Before: {'actions': ['PUMP_OFF'], 'instructions': 8, 'cost': 14, 'sensor_reads': 1}
+After:  {'actions': ['PUMP_OFF'], 'instructions': 8, 'cost': 14, 'sensor_reads': 1}
+Pump logs match: True

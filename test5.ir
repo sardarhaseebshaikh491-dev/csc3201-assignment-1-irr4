@@ -1,0 +1,6 @@
+READ moisture
+IF moisture < 50 THEN
+    PUMP_ON
+ELSE
+    PUMP_OFF
+END
